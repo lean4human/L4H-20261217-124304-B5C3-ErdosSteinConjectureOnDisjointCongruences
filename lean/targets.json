@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-124304-B5C3-ErdosSteinConjectureOnDisjointCongruences",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8dc2baeffd1489b66ad2c7e676eb08cea6cd60a09ab07e91e18d681bb4d6b7cc",
+      "source": {
+        "revision": "b62b61877872c95969dac354d5cf928669b2d116",
+        "path": "README.md",
+        "sha256": "862c82ef3c8937189988dedd00fb180b531530dd80eb9aad46f7ada167cf734a",
+        "authors": [
+          "Paul Erdős",
+          "S. Stein"
+        ],
+        "locator": "Part I, item 24, printed p. 235 (PDF p. 15), closing sentence of the paragraph beginning “Stein and I asked the following question”.",
+        "prior_credit": "Paul Erdős and S. Stein proposed the conjecture. Paul Erdős and Endre Szemerédi proved a stronger upper bound, as reported by Régis de la Bretèche, Kevin Ford and Joseph Vandehey in 2013."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $x$, let $k_x$ be the largest size of a finite family of pairwise disjoint residue classes with distinct positive moduli at most $x$. Erdős and Stein conjectured that $k_x=o(x)$ as $x\\to\\infty$.\n\nEquivalently, for every real $\\varepsilon>0$ there exists a natural number $X$ such that, for every natural number $x\\ge X$ and every admissible family $S$ at $x$,\n$$\n\\lvert S\\rvert \\le \\varepsilon x.\n$$",
+          "title": "The Erdős–Stein conjecture on disjoint congruences",
+          "value": "The target makes the asymptotic conjecture precise as a single bound that applies to every admissible finite family beyond a cutoff depending only on the prescribed error."
+        },
+        "zh": {
+          "statement": "对每个正整数 $x$，设 $k_x$ 为满足以下条件的有限同余类族的最大大小。各同余类两两不相交，模数是互不相同且不超过 $x$ 的正整数。埃尔德什与斯坦猜想，当 $x\\to\\infty$ 时有 $k_x=o(x)$。\n\n等价地，对每个实数 $\\varepsilon>0$，存在自然数 $X$，使得对每个满足 $x\\ge X$ 的自然数 $x$，以及在 $x$ 下满足条件的每个同余类族 $S$，都有\n$$\n\\lvert S\\rvert \\le \\varepsilon x.\n$$",
+          "title": "埃尔德什与斯坦的互不相交同余类猜想",
+          "value": "形式化命题将渐近猜想写成统一上界。对给定误差选定一个下界后，每个不小于该下界的参数及其对应的全部合格有限同余类族都满足该上界。"
+        }
+      }
+    }
+  }
 }
